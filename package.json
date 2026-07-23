@@ -1,0 +1,9 @@
+{
+  "name": "form-4-alert-bot",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/index.ts"
+  },
+  "dependencies": {}
+}
